@@ -1,0 +1,14 @@
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\application\AsignaturaService.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\application\EstudianteService.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\domain\model\Asignatura.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\domain\model\Auditoria.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\domain\model\Estudiante.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\domain\repository\AsignaturaRepository.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\domain\repository\AuditoriaRepository.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\domain\repository\EstudianteRepository.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\infraestructure\persistence\interceptor\MedirTiempo.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\infraestructure\persistence\interceptor\MedirTiempoInter.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\infraestructure\persistence\repository\AsignaturaRepositoryImp.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\infraestructure\persistence\repository\AuditoriaRepositoryImp.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\infraestructure\persistence\repository\EstudianteRepositoyImp.java
+C:\Users\Ismael Andrango\Documents\UCE\Semestre 26-27\Programacion Avanzada II\pa2_u1_p2_ia\src\main\java\ec\edu\uce\ia\practica\Main.java
